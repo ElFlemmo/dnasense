@@ -1,6 +1,7 @@
 DB="/data/kraken2_db"
 THREADS=48
 OUTDIR="kraken2_out"
+mkdir -p "$OUTDIR"
 
 for fasta in *.fa; do
   sample=${fasta%%.*}          
@@ -12,5 +13,5 @@ for fasta in *.fa; do
     --use-names \
     --classified-out "$OUTDIR/${sample}.classified#.fa" \
     --unclassified-out "$OUTDIR/${sample}.unclassified#.fa" \
-    --fasta-input "$fasta"
+    "$fasta"
 done

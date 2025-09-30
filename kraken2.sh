@@ -1,6 +1,6 @@
-DB = "/data/kraken2_db" \
-THREADS = 48
-OUTDIR = "kraken2_out"
+DB="/data/kraken2_db"
+THREADS=48
+OUTDIR="kraken2_out"
 
 for fasta in *.fa; do
   sample=${fasta%%.*}          
